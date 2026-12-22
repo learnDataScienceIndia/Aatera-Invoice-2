@@ -427,13 +427,31 @@
                flex-shrink:0;margin-bottom:-5px;margin-left:-60px;position:relative;z-index:2;}
 
     /* Bottom strip */
-    .foot-strip{
-      background:linear-gradient(90deg,var(--blue-dk),var(--green-dk));
-      display:flex;
-      justify-content:space-between;
-      align-items:center;padding:6px 20px;
-      font-size:9.5px;color:rgba(255,255,255,.75);font-weight:500;
+   .foot-strip {
+    background: linear-gradient(90deg, var(--green-dk), var(--blue-dk));
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    font-size: 10px;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.foot-strip span {
+    white-space: nowrap;
+}
+
+@media print {
+    .foot-strip {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
     }
+}
 
     /* ═══════════════ TERMS & CONDITIONS PAGE ═══════════════ */
     .tc-page{
